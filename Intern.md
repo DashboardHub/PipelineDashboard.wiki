@@ -29,3 +29,7 @@
 * Use GitHub milestones to plan their weekly work
 * CRM (track user interaction?)
 * IFTTT (Twitter -> LinkedIn)
+
+### Flyer
+
+![Intern flyer](https://user-images.githubusercontent.com/624760/35265750-ef0c0d86-0018-11e8-91fa-7a5d88c43f89.png)
