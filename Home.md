@@ -1,5 +1,9 @@
 All **DashboardHub** is open source and publicly available, please join our community.
 
+## Intros
+
+- [On boarding](https://github.com/DashboardHub/PipelineDashboard/wiki/On-boarding)
+
 ## Retrospectives
 
 Reflect and review on previous sprints work, see what we did well and what can be improved, then agree a list of actions to try in the following sprint
