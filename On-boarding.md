@@ -4,6 +4,7 @@
 
 - GitHub account
 - Slack account
+- Exchange contact details
 
 ## Questions
 
