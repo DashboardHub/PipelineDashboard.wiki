@@ -8,13 +8,14 @@
 
 ## Questions
 
+- What do you want to get out of your time at DashboardHub?
 - Can we stream our standup, meetings, pairing etc?
 
 ## Background
 
 - Agile terminology (sprint, retro, standup etc)
-- No intro to **DashboardHub** in the 1st half of the sprint, as want to get feedback on how to lower the entry
-- **DashboardHub** intro in the 2nd half of the sprint
+- No intro to **DashboardHub** in the 1st sprint, as want to get feedback on how to lower the entry
+- **DashboardHub** intro in the 2nd sprint
 
 ## Timings
 
