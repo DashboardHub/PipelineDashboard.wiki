@@ -15,7 +15,7 @@ Startup grind event strategy... *(WIP)*
 ## Questions / Market research
 
 - What people would like to see DashboardHub do
-- ...
+- How much people would be happy to pay for what features
 
 Poll?
 
