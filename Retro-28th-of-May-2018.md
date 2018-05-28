@@ -1,5 +1,9 @@
 Team retrospective after first week.
 
+Team members contributing to retro:
+- Tilly
+- Eddie
+
 | What worked well | What could be improved | Suggested actions |
 | :--- | :--- | :--- |
 | Supportive team | Occasionally meet up to pair | Pairing in person (Sat 16th of June) |
