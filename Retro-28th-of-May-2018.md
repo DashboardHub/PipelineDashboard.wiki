@@ -2,5 +2,6 @@ Team retrospective after first week.
 
 | What worked well | What could be improved | Suggested actions |
 | :--- | :--- | :--- |
-| e.g. Remote working | | |
-| | e.g. Planning | |
+| Supportive team | Occasionally meet up to pair | Pairing in person (Sat 16th of June) |
+| Passionate team | Admin tasks could be improved | Try to use `project` board |
+| Flexible working (time & remote) allows to be focussed & efficient | Larger backlog & more details | Eddie to put more body in the descriptions |
