@@ -21,3 +21,9 @@
 
 - Agree daily standup time, max 30mins (e.g. everyday at 8am)
 - Agree weekly retro & planning (e.g. every Monday at 8am)
+
+## Team workflow
+
+- Use project board for current sprint / milestone
+- Owner of item takes from `backlog` column and owns until (and including) `review` column
+- After review & merge, reviewer moves to `done` column
