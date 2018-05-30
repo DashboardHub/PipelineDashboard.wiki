@@ -58,3 +58,9 @@ Prohibited: Chairs
 	 
 ***Be sure that your banner is no larger than 72in height x 30in width (183cm height x 76cm width) as they must be placed on the floor behind your table. Please consider having the information printed on the top side of the banner given the banner will be placed behind the table.  If you are looking for vendor in London, please feel free to use our vendor.
 ```
+
+### Example stands
+
+![example stand 1](https://user-images.githubusercontent.com/11989248/40712791-6f44aab2-63f6-11e8-9a9d-850500addbcb.png)
+
+![example stand 2](https://user-images.githubusercontent.com/11989248/40712796-734bc1d6-63f6-11e8-8913-cbd99a288040.png)
