@@ -43,21 +43,18 @@ Wednesday 13th of June 730am - 7pm
 ### Provided stand info
 
 ```
-Exhibition Materials
- 
 Provided: 36-inch round x 4 feet high cocktail table
-                    Conference Signage with Your Company Logo
-                    Black linens
-                    Wi-Fi
-                    2 Power Outlets (Please note that outlets may not be right next to your booth. See Recommended…)
+	  Black linens
+	  Wi-Fi
+	  2 Power Outlets (Please note that outlets may not be right next to your booth. See Recommended…)
 Allowed: 1 – Display Monitor (If used must be placed on the table)
-                 1 – Pop-up Banner (ONLY IF PLACED ON THE TABLE)***
+                 1 – Pop-up Banner (ONLY IF PLACED BEHIND THE TABLE)***
                  Small swag items
 Recommended:  1 – Power Strip (Bring a power strip if more outlets are needed)
-                              1 – Extension Cord (Bring a power strip if more outlets are needed)
+	               1 – Extension Cord (Bring a power strip if more outlets are needed)
 Prohibited: Chairs
-                       Floor display items
-                       Speakers or audio amplifiers
-                   
-Be sure that your banner is no larger than 36in height x 30in width (91cm height x 76cm width) as they must be placed on the table and cannot be placed on the floor. As well, they are not allowed to cover the conference signage that will hang above your exhibition space.
+	     Floor display items 
+	     Speakers or audio amplifiers
+	 
+***Be sure that your banner is no larger than 72in height x 30in width (183cm height x 76cm width) as they must be placed on the floor behind your table. Please consider having the information printed on the top side of the banner given the banner will be placed behind the table.  If you are looking for vendor in London, please feel free to use our vendor.
 ```
