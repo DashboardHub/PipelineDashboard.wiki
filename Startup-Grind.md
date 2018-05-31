@@ -25,18 +25,19 @@ Tuesday 12th of June 5pm to 9pm (we are not there the whole time, just for a bit
 - Welcome party for exhibitors at `WeWork Moorgate`
 
 Wednesday 13th of June 730am - 7pm
--  Main event at `Conference Central West Minster Hall`
-- 2 people always on the stand (1 of them will mostly be me)
+- Main event at `Conference Central West Minster Hall`
+- Min 2 people always on the stand (1 of them will mostly be me)
 - When its quiet please go and see talks / presentations etc
 - Keep an eye on Slack when away from the stand, so if it gets busy we can let everyone know to return
-- Short team video at the beginning of the event and what our aspirations are
-- Short team video at the end of the event on how it went
+- Team / Individual video on few words about (optional - will be post edited, so might not get used but prefer to have more content)
+   - beginning of the event - how we are feeling, what our aspirations are etc
+   - end of the event - how it went, how are we feeling etc
 
 *Note: From my experience last year as an attendee to this event, I dont think it is going to be super busy at the stands, most people go for the talks and occasionally pass by the stands, so we should be able to rotate with always 1 or 2 people on a break / watching talks etc*
 
 ## And
 
-**Most importantly ... HAVE FUN and be part of the buzz!**
+**Most importantly ... HAVE FUN!**
 
 --- 
 
