@@ -5,26 +5,40 @@ Startup grind event strategy... *(WIP)*
 - Explain where we are at, main features (currently *Alpha*)
    - Environment version that sits in with their current process
    - Environment monitoring
-- Where we want to go over the next few months
+- Roadmap of future features (not in order)
    - Realtime notifications
-   - Social deployments
-   - Customised project dashboard
+   - Social deployments (allow people to follow environments / projects)
+   - Project dashboard (grouped environments)
+   - Team management (allow team members to manage environments)
+   - Mobile app
    - ...
 - Fully **OpenSource**, including planning, milestones, issues etc. So they can join the journey and help guide the direction of **DashboardHub**
 
-## Questions / Market research
+## Equipment
 
-- What people would like to see DashboardHub do
-- How much people would be happy to pay for what features
+- Laptop for video
+- iPad for sign up
+- Camera
 
-Poll?
+- Postcards, stickers, sweets, pull up banner, transparent plaque, foam board, 2 banners, tshirts, bag
+
+## Questions / Market research / Goal
+
+Explain what is DashboardHub, current features and future features.
+
+- What are your initial thoughts
+- What features would they like to see
+- Would you be prepared to pay £10 per environment
+- What social media would you like to follow us on (e.g. twitter, instagram, facebook, linkedIn, youtube ... )
+- Sign up to newsletter / future updates
 
 ## Plan
 
-Tuesday 12th of June 5pm to 9pm (we are not there the whole time, just for a bit)
+Tuesday 12th of June 6pm to 7pm (we are not there the whole time, just for a bit)
 - Welcome party for exhibitors at `WeWork Moorgate`
+- Bring t-shirts, postcards
 
-Wednesday 13th of June 730am - 7pm
+Wednesday 13th of June 730am - 530pm
 - Main event at `Conference Central West Minster Hall`
 - Min 2 people always on the stand (1 of them will mostly be me)
 - When its quiet please go and see talks / presentations etc
