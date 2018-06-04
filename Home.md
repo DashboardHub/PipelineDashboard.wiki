@@ -13,4 +13,4 @@ All **DashboardHub** is open source and publicly available, please join our comm
 Reflect and review on previous sprints work, see what we did well and what can be improved, then agree a list of actions to try in the following sprint
 
 - [28th of May 2018](https://github.com/DashboardHub/PipelineDashboard/wiki/Retro-28th-of-May-2018)
-- [3rd of June 2018](https://github.com/DashboardHub/PipelineDashboard/wiki/Retro-3rd-of-June-2018)
+- [4th of June 2018](https://github.com/DashboardHub/PipelineDashboard/wiki/Retro-4th-of-June-2018)
