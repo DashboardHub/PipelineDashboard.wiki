@@ -3,8 +3,8 @@ Startup grind event strategy... *(WIP)*
 ## Goal
 
 - Explain where we are at, main features (currently *Alpha*)
-   - Environment version that sits in with their current process
-   - Environment monitoring
+   - Environment version that sits in with their current process (Releases)
+   - Environment monitoring (pings) in addition to Releases
 - Roadmap of future features (not in order)
    - Realtime notifications
    - Social deployments (allow people to follow environments / projects)
