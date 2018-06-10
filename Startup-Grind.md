@@ -6,11 +6,14 @@ Startup grind event strategy... *(WIP)*
    - Environment version that sits in with their current process (Releases)
    - Environment monitoring (pings) in addition to Releases
 - Roadmap of future features (not in order)
+   - Project dashboard (grouped environments)
    - Realtime notifications
    - Social deployments (allow people to follow environments / projects)
-   - Project dashboard (grouped environments)
    - Team management (allow team members to manage environments)
-   - Mobile app
+   - Native Mobile app
+   - Scheduled release
+   - Widgets to embed in their own sites / apps
+   - Other?
    - ...
 - Fully **OpenSource**, including planning, milestones, issues etc. So they can join the journey and help guide the direction of **DashboardHub**
 
