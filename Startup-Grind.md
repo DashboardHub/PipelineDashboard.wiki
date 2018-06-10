@@ -19,8 +19,8 @@ Startup grind event strategy... *(WIP)*
 
 ## Equipment
 
-- Laptop for video
-- iPad for sign up
+- Laptop for video / demo / sign up
+- iPad for sign up?
 - Camera
 
 - Postcards, stickers, sweets, pull up banner, transparent plaque, foam board, 2 banners, tshirts, bag
