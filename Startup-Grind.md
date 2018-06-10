@@ -31,7 +31,7 @@ Explain what is DashboardHub, current features and future features.
 
 - What are your initial thoughts
 - What features would they like to see
-- Would you be prepared to pay £10 per environment
+- Would you be prepared to pay £10 per private environment
 - What social media would you like to follow us on (e.g. twitter, instagram, facebook, linkedIn, youtube ... )
 - Sign up to newsletter / future updates
 
