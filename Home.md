@@ -14,6 +14,7 @@ Reflect and review on previous sprints work, see what we did well and what can b
 
 - [28th of May 2018](https://github.com/DashboardHub/PipelineDashboard/wiki/Retro-28th-of-May-2018)
 - [4th of June 2018](https://github.com/DashboardHub/PipelineDashboard/wiki/Retro-4th-of-June-2018)
+- [18th of June 2018](https://github.com/DashboardHub/PipelineDashboard/wiki/Retro-18th-of-June-2018)
 
 ## Scratch area
 
