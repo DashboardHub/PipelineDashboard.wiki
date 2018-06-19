@@ -18,7 +18,6 @@ Action points from last retro:
 | Worked well as a team | - | - |
 | - | Exhibiting back towards people | - |
 | - | Pitch deck x2 (tech & non-tech) | - |
-| - | Twitter & Facebook for social media, potential boasting (LinkedIn in the future) | - |
 | Team worked well together and improved our pitches (e.g. non tech pitch, Dominos example) | - | - |
 | - | Retro not a typical retro | Split discussion on team (retro) and product |
 | - | List all points then discuss later | Everyone lists their points, then go through and discuss as a team |
@@ -39,6 +38,7 @@ Action points from last retro:
 
 | What worked well | What could be improved | Suggested actions |
 | :--- | :--- | :--- |
+| - | Twitter & Facebook for social media, potential boasting (LinkedIn in the future) | - |
 | - | UI more visual, for example similar to Dominos (pie) | - |
 | - | UI use breadcrumbs to know where one is | - |
 | - | More features would dilute the product, focus more on the Releases | - |
