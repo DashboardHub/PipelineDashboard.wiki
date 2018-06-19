@@ -38,7 +38,7 @@ Action points from last retro:
 
 | What worked well | What could be improved | Suggested actions |
 | :--- | :--- | :--- |
-| - | Twitter & Facebook for social media, potential boasting (LinkedIn in the future) | - |
+| - | Twitter & Facebook for social media, potential boosting (LinkedIn in the future) | - |
 | - | UI more visual, for example similar to Dominos (pie) | - |
 | - | UI use breadcrumbs to know where one is | - |
 | - | More features would dilute the product, focus more on the Releases | - |
