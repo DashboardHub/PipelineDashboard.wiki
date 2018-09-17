@@ -17,4 +17,4 @@ Action points from last retro:
 ## Ideas
 
 - team vlogging (platform? style? ...)
-   - with guest appearance
+- with guest (not DH) appearance
